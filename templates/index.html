@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Sales Dashboard</title>
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding: 40px;
+        }
+        h1 { color: #38bdf8; }
+        .dashboard {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            width: 200px;
+        }
+        h2 { color: #38bdf8; }
+    </style>
+</head>
+<body>
+    <h1>E-Commerce Sales Dashboard</h1>
+    <p>Sales Performance Analysis</p>
+
+    <div class="dashboard">
+        <div class="card">
+            <h2>Total Revenue</h2>
+            <h3>{{ revenue }}</h3>
+        </div>
+        <div class="card">
+            <h2>Total Profit</h2>
+            <h3>{{ profit }}</h3>
+        </div>
+        <div class="card">
+            <h2>Total Orders</h2>
+            <h3>{{ orders }}</h3>
+        </div>
+        <div class="card">
+            <h2>Units Sold</h2>
+            <h3>{{ quantity }}</h3>
+        </div>
+    </div>
+</body>
+</html>
